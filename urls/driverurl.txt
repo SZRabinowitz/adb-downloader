@@ -1,1 +1,1 @@
-https://dl.google.com/android/repository/usb_driver_r13-windows.zip?lastUpdated=Fri-Jan--1-04-47-04-UTC-2027
+https://dl.google.com/android/repository/usb_driver_r13-windows.zip?lastUpdated=Sat-Jan--2-04-14-45-UTC-2027
